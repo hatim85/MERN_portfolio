@@ -80,8 +80,8 @@ export function ContactSection() {
   const downloadResume = () => {
     // Create a mock resume download
     const link = document.createElement("a")
-    link.href = "/Hatim-Resume.pdf" // This would be the actual resume file
-    link.download = "Hatim-Resume.pdf"
+    link.href = "/Hatim-Resume-MERN.pdf" // This would be the actual resume file
+    link.download = "Hatim-Resume-MERN.pdf"
     document.body.appendChild(link)
     link.click()
     document.body.removeChild(link)
